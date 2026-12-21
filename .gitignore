@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.jsonl
+build/
+dist/
+.DS_Store
